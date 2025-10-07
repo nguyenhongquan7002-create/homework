@@ -1,0 +1,8 @@
+2
+a = int(input("Nhập số a: "))
+b = int(input("Nhập số b: "))
+print("Trước khi hoán đổi: a =", a, ", b =", b)
+a = a ^ b
+b = a ^ b
+a = a ^ b
+print("Sau khi hoán đổi: a =", a, ", b =", b)
